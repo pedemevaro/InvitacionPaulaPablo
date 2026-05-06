@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #333;
+  background: #faf9f7;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  background: url('https://images.unsplash.com/photo-1520854221256-17451cc331bf') center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.4);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.overlay h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+}
+
+.date {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+/* CONTENT */
+.content {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.content h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.details {
+  margin: 20px 0;
+}
+
+.map-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 1px solid #333;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.map-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* FORM */
+.form-section {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea, select {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 12px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #555;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .overlay h1 {
+    font-size: 2rem;
+  }
+}
