@@ -38,6 +38,35 @@ body {
   font-size: 1.2rem;
 }
 
+/* COUNTDOWN */
+.countdown {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown-item span {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  line-height: 1;
+  min-width: 2ch;
+  text-align: center;
+}
+
+.countdown-item label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
 /* CONTENT */
 .content {
   text-align: center;
@@ -55,7 +84,7 @@ body {
 
 .map-btn {
   display: inline-block;
-  margin-top: 20px;
+  margin-top: 14px;
   padding: 10px 20px;
   border: 1px solid #333;
   text-decoration: none;
@@ -68,11 +97,46 @@ body {
   color: #fff;
 }
 
+/* MAPS */
+.maps-section {
+  padding: 60px 20px;
+  background: #faf9f7;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.map-block h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.map-block iframe {
+  width: 100%;
+  border-radius: 4px;
+  display: block;
+}
+
+.map-block .map-btn {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+}
+
 /* FORM */
 .form-section {
   background: #fff;
   padding: 60px 20px;
   text-align: center;
+}
+
+.form-section h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 30px;
 }
 
 form {
@@ -87,6 +151,22 @@ input, textarea, select {
   padding: 10px;
   border: 1px solid #ccc;
   font-size: 1rem;
+}
+
+::placeholder {
+  color: #9ca3af;
+}
+
+::-webkit-input-placeholder {
+  color: #9ca3af;
+}
+
+select.placeholder-active {
+  color: #9ca3af;
+}
+
+select option {
+  color: #333;
 }
 
 button {
@@ -114,5 +194,17 @@ footer {
 @media (max-width: 600px) {
   .overlay h1 {
     font-size: 2rem;
+  }
+
+  .countdown {
+    gap: 18px;
+  }
+
+  .countdown-item span {
+    font-size: 2rem;
+  }
+
+  .maps-section {
+    padding: 40px 16px;
   }
 }
